@@ -33,12 +33,12 @@ src/main/java/ru/mifi/
 
 
 **Раздел 3: Запуск и тестирование**
-```markdown
+
 ## 🏃‍♂️ Как запустить
 
 1. **Клонируйте репозиторий:**
-   `git clone https://github.com/Yadovitiy/java-finance-manager.git`
-   `cd java-finance-manager`
+   `git clone https://github.com/Yadovitiy/finance-manager.git`
+   `cd finance-manager`
 
 2. **Соберите проект:**
    `mvn clean package`
